@@ -1,1 +1,13 @@
-Excel file content
+Excel file content 
+Sample Content
+Case 2: Centralized & Remote-First Collaboration Workflow
+Scenario: As a member of the PMO (Project Management Office) working across distributed locations, you need to manage project tracking assets centrally. You will establish a cloud repository and synchronize updates from your local laptop. 
+•	Step 1: Log into GitHub and create a new public repository named PMO-Office. 
+•	Step 2: Add an initial tracking file directly via the GitHub UI (e.g., Inventory.xlsx or a placeholder markdown inventory log) and commit it. 
+•	Step 3: Clone this remote repository to your local (Virtual Machine) to establish a linked local repository. 
+•	Step 4: In your local repository, create a new planning document (e.g., Project_Plan.txt) and update the inventory file. 
+•	Step 5: Stage and commit these changes locally. 
+•	Step 6: Push your local commits back to the GitHub server to make them visible to the global team. 
+•	Step 7: Check github to see all files are present
+4.	Outputs/Results:
+This exercise will help on learning of GIT basics and branching & merging operations. Also will help to understand local and server repository. Also it will help on building a GIT repository and also will help to Add, Commit and Push Functionality of GIT.
