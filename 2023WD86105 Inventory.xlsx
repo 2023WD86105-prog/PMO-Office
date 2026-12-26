@@ -11,3 +11,4 @@ Scenario: As a member of the PMO (Project Management Office) working across dist
 •	Step 7: Check github to see all files are present
 4.	Outputs/Results:
 This exercise will help on learning of GIT basics and branching & merging operations. Also will help to understand local and server repository. Also it will help on building a GIT repository and also will help to Add, Commit and Push Functionality of GIT.
+Added Project_plan to this
